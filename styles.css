@@ -1,0 +1,134 @@
+:root {
+  --bg-white: #ffffff;
+  --text-dark: #1f1d1a;
+  --text-muted: #5b554a;
+  --gold-light: #e7c978;
+  --gold-main: #c59b27;
+  --gold-deep: #9b7412;
+  --border-gold: rgba(197, 155, 39, 0.35);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-white);
+  color: var(--text-dark);
+  font-family: "Georgia", "Times New Roman", serif;
+  line-height: 1.65;
+}
+
+/* Goldene Akzentlinie ganz oben */
+.gold-top-bar {
+  width: 100%;
+  height: 8px;
+  background: linear-gradient(90deg, var(--gold-deep), var(--gold-light), var(--gold-main), var(--gold-light), var(--gold-deep));
+}
+
+/* Zentrierter Hauptcontainer */
+.page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 56px 24px 88px;
+  text-align: center;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Badge-Platzhalter mit festen px-Maßen */
+.badge-slot {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 2px solid var(--gold-main);
+  background: radial-gradient(circle at top, #fffdf7, #f9f2dc);
+  box-shadow: 0 10px 30px rgba(155, 116, 18, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.badge-img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.gold-divider {
+  width: 120px;
+  height: 2px;
+  margin: 32px auto 24px;
+  background: linear-gradient(90deg, transparent, var(--gold-main), transparent);
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.9rem, 4vw, 2.75rem);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--gold-deep);
+}
+
+.subtitle {
+  margin: 12px 0 0;
+  font-size: 1.08rem;
+  color: var(--text-muted);
+}
+
+/* Vertikale Aufzählung der Aspekte */
+.aspects {
+  margin-top: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.aspect-item {
+  padding: 28px 28px;
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-gold);
+  border-top: 3px solid var(--gold-main);
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(155, 116, 18, 0.05);
+}
+
+.aspect-item h2 {
+  margin: 0 0 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--gold-deep);
+}
+
+.aspect-item p {
+  margin: 0;
+  font-size: 1.02rem;
+  color: var(--text-dark);
+}
+
+@media (max-width: 520px) {
+  .page {
+    padding: 40px 18px 64px;
+  }
+
+  .badge-slot,
+  .badge-img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .aspect-item {
+    padding: 22px 18px;
+  }
+}
